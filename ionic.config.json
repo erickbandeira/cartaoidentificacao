@@ -1,0 +1,7 @@
+{
+  "name": "CartaoDigital",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
